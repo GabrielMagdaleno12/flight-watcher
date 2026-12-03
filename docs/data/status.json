@@ -1,13 +1,13 @@
 {
  "google": {
   "ok": true,
-  "at": "2026-12-02T11:09:58.711Z",
+  "at": "2026-12-03T13:31:22.455Z",
   "offers": 4,
-  "lastOkAt": "2026-12-02T11:09:58.711Z"
+  "lastOkAt": "2026-12-03T13:31:22.455Z"
  },
  "travelpayouts": {
   "ok": false,
-  "at": "2026-12-02T11:09:58.711Z",
+  "at": "2026-12-03T13:31:22.455Z",
   "code": "not_configured",
   "error": "TRAVELPAYOUTS_TOKEN não configurado"
  }
