@@ -1,11 +1,9 @@
 {
  "google": {
-  "ok": false,
-  "at": "2026-12-24T22:01:13.788Z",
+  "ok": true,
+  "at": "2026-12-25T02:37:09.538Z",
   "offers": 0,
-  "lastOkAt": "2026-12-24T17:11:32.986Z",
-  "code": "blocked",
-  "error": "verificação anti-robô"
+  "lastOkAt": "2026-12-25T02:37:09.538Z"
  },
  "travelpayouts": {
   "ok": false,
