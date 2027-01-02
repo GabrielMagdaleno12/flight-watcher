@@ -1,5 +1,17 @@
 [
  {
+  "t": "2027-01-02T10:53:22.209Z",
+  "searchId": "gru-mia-2027-09-01",
+  "label": "São Paulo → Miami",
+  "price": 4077,
+  "airline": "Arajet",
+  "source": "google",
+  "url": "https://www.google.com/travel/flights?q=Flights%20to%20MIA%20from%20GRU%20on%202027-09-01&curr=BRL&hl=pt-BR",
+  "belowTarget": false,
+  "flash": true,
+  "dropPct": 25
+ },
+ {
   "t": "2026-12-30T11:40:27.180Z",
   "searchId": "gru-mia-2027-09-01",
   "label": "São Paulo → Miami",
